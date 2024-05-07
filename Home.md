@@ -1,5 +1,3 @@
-# Entra ID apps report
-
 This solution gathers information about App Registrations and Service Principals of an Entra ID tenant and shows the information in a Power BI report. The report shows information about these objects and also information of expiring credentials, permissions granted to the apps, and EXO policies tied to the apps.
 
 ## Features
@@ -14,7 +12,9 @@ The solution uses these Azure resources:
 Resource|Reason
 -|-
 Automation Account | Used to execute the runbooks that gather information from Entra ID
-Storage Account (tables) | Used to store the information about apps, service principals and sent notifications
+Storage Account (tables) | Used to store the information about apps, service principals and sent notifications.
+
+A simple diagram to show the architecture:
 
 ![solution-diagram](img/solution-diagram.png)
 
