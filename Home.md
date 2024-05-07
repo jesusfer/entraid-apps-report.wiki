@@ -1,6 +1,8 @@
 # Entra ID Apps Report
 
-This solution gathers information about App Registrations and Service Principals of an Entra ID tenant and shows the information in a Power BI report. The report shows information about these objects and also information of expiring credentials, permissions granted to the apps, and EXO policies tied to the apps.
+This solution gathers information about App Registrations and Service Principals of an Entra ID tenant and shows the information in a Power BI report.
+
+There’s also some extra information like expiring credentials, permissions granted to the apps, and EXO policies tied to these apps.
 
 ## Features
 
@@ -8,24 +10,31 @@ This solution gathers information about App Registrations and Service Principals
 * Email notifications of expiring credentials to application owners (see [email notifications](notifications.md)).
 * EXO Application Access Policies related to the tenant's service principals.
 
+### Planned features
+
+* Information about EXO Role assignments to service principals.
+
 ## Solution diagram
 
 The solution uses these Azure resources:
+
 Resource|Reason
 -|-
 Automation Account | Used to execute the runbooks that gather information from Entra ID
 Storage Account (tables) | Used to store the information about apps, service principals and sent notifications.
 
-A simple diagram to show the architecture:
+A diagram to show the architecture:
 
 ![solution-diagram](img/solution-diagram.png)
 
 ## Setup
 
 The deployment consists of several steps:
-1. Create all Azure resources.
-2. Schedule the runbooks.
-3. Connect and publish the report.
+
+1. Create all the Azure resources.
+2. Set up variables in the Automation account.
+3. Schedule the runbooks.
+4. Connect and publish the report.
 
 Head over to the [install docs](install.md) to get started.
 
@@ -37,7 +46,7 @@ More information available here:
 
 ### Runbooks
 
-Automation runbooks automate crunching the data and sending email notifications. Several runbook exists:
+Automation runbooks automate crunching the data and sending email notifications. Several runbooks exists:
 
 Runbook | Description | Schedule
 -|-|-
