@@ -1,3 +1,5 @@
+# Entra ID Apps Report
+
 This solution gathers information about App Registrations and Service Principals of an Entra ID tenant and shows the information in a Power BI report. The report shows information about these objects and also information of expiring credentials, permissions granted to the apps, and EXO policies tied to the apps.
 
 ## Features
