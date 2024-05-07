@@ -36,13 +36,13 @@ The deployment consists of several steps:
 3. Schedule the runbooks.
 4. Connect and publish the report.
 
-Head over to the [install docs](install.md) to get started.
+Head over to the [install docs](https://github.com/jesusfer/apps-report/wiki/install) to get started.
 
 ## More information
 
 More information available here:
 - [Detailed data model](data.md)
-- [Configuration variables](install.md#configuration-variables)
+- [Configuration variables](https://github.com/jesusfer/apps-report/wiki/install#configuration-variables)
 
 ### Runbooks
 
