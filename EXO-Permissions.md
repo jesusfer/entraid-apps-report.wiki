@@ -1,6 +1,4 @@
-# Granting EXO Permissions
-
-These instructions don't try to be a replacement from the official docs and are here just for reference. Official docs will probably be always more up-to-date than this document.
+>These instructions don't try to be a replacement from the official docs and are here just for reference. Official docs will probably be always more up-to-date than this document.
 
 ## Introduction
 

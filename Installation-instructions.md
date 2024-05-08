@@ -1,5 +1,3 @@
-# How to install the solution
-
 Please review carefully the following instructions. Make sure you read all the notes too, they contain important information.
 
 If something should be clarified, please use the [discussions](https://github.com/jesusfer/apps-report/discussions) section of the repo or create an [issue](https://github.com/jesusfer/apps-report/issues) if you have a problem.

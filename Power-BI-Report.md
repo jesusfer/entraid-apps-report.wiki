@@ -1,6 +1,4 @@
-# Report pages
-
-Information about the data model is available [here](https://github.com/jesusfer/apps-report/wiki/Data-model).
+This is an overview of how the report shows the gathered information. Information about the data model is available [here](https://github.com/jesusfer/apps-report/wiki/Data-model).
 
 ## Overview
 
@@ -38,7 +36,7 @@ Filters:
 - If the app needs to be assigned to users or groups so they can use it.
 - By number of assigned principals to the app.
 - If the service principal has an app registration in this tenant.
-- If the service principal has an owner. Review [this information](https://github.com/jesusfer/apps-report/wiki/Notifications) about what this means.
+- If the service principal has an owner. Review [this information](https://github.com/jesusfer/apps-report/wikiEmail-Notifications about what this means.
 
 ![enterprise-applications](img/page-enterprise-applications.png)
 

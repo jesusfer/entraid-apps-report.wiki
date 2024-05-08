@@ -1,5 +1,3 @@
-# Detailed data model
-
 This is a description of the data stored in the storage account. This data is then loaded in the Power BI report with minimal modification.
 
 >Anywhere in this document, `PK` means PrimaryKey and `RK` means RowKey. This is standard Storage Account table concepts.
