@@ -10,7 +10,7 @@ The app registration/service principal needs to be created before granting permi
 
 The steps are:
 
->The first step is part of the [prerequisites](https://github.com/jesusfer/apps-report/wiki/Installation-instructions.md#prerequisites).
+>The first step is part of the [prerequisites](https://github.com/jesusfer/apps-report/wiki/Installation-instructions#prerequisites).
 
 1. Have the app registration ready.
     * This service principal is expected to be the same as the one used to connect to MS Graph.
@@ -45,7 +45,6 @@ Connect-ExchangeOnline -Organization $tenant -Verbose -ShowBanner:$false
     Docs:
     * [New-ManagementScope](https://learn.microsoft.com/en-us/powershell/module/exchange/new-managementscope?view=exchange-ps)
     * [Recipient filter properties](https://learn.microsoft.com/en-us/powershell/exchange/recipientfilter-properties?view=exchange-ps)
-
 
     ```PowerShell
     $sendMailAs = "apps.notifications@example.onmicrosoft.com"
