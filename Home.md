@@ -7,7 +7,7 @@ There’s also some extra information like expiring credentials, permissions gra
 ## Features
 
 * Power BI report with information of App Registrations and Service Principals.
-* Email notifications of expiring credentials to application owners (see [email notifications](https://github.com/jesusfer/apps-report/wikiEmail-Notifications).
+* Email notifications of expiring credentials to application owners (see [email notifications](https://github.com/jesusfer/apps-report/wikiEmail-Notifications)).
 * EXO Application Access Policies related to the tenant's service principals.
 
 ### Planned features
