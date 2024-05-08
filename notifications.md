@@ -8,6 +8,10 @@ For these cases, the solution will look for owners in the notes section of a ser
 
 The runbook `email-notifications.ps1` should be scheduled to run every day and will send two expiration notifications: 30 and 15 days before a credential expires (secret or certificate).
 
+## Email content
+
+TODO
+
 ## Setup
 
 The runbook uses a service principal to send email notification when a credential is close to expiration. The email is sent from a service account that must have an inbox in Exchange Online so that it can be used via Microsoft Graph.

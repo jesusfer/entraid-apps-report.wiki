@@ -1,10 +1,17 @@
 # Detailed data model
 
+Jump to:
+
+* [Service principals](#service-principals)
+* [App registrations](#app-registrations)
+* [EXO Policies](#exo-policies)
+* [Sent notifications](#sent-notifications)
+
 ## Service Principals
 
 Storage Table: ServicePrincipals
 
-[servicePrincipal resource](https://learn.microsoft.com/en-us/graph/api/resources/serviceprincipal?view=graph-rest-1.0)
+[MS Graph: servicePrincipal resource](https://learn.microsoft.com/en-us/graph/api/resources/serviceprincipal?view=graph-rest-1.0)
 
 ```PowerShell
 GET /servicePrincipals?$select=accountEnabled,appId,appRoleAssignmentRequired,appRoles,displayName,id,keyCredentials,notes,oauth2PermissionScopes,passwordCredentials,preferredSingleSignOnMode,replyUrls,resourceSpecificApplicationPermissions,samlSingleSignOnSettings,servicePrincipalNames,servicePrincipalType,signInAudience&$expand=appRoleAssignedTo
@@ -50,7 +57,9 @@ Status|Relationship|Description
 **pending**|`transitiveMemberOf`|List the groups that this service principal is a member of. This operation is transitive and includes the groups that this service principal is a nested member of
 **pending**|`oauth2PermissionGrants`|Delegated permission grants authorizing this service principal to access an API on behalf of a signed-in user
 
-### Service principal
+### Service principal table
+
+>Anywhere in this document, `PK` means PrimaryKey and `RK` means RowKey. This is standard Storage Account table concepts.
 
 PK|RK
 -|-
@@ -154,7 +163,7 @@ PrincipalId | principalId
 
 Storage Table: Applications
 
-[application resource type](https://learn.microsoft.com/en-us/graph/api/resources/application?view=graph-rest-1.0)
+[MS Graph: application resource type](https://learn.microsoft.com/en-us/graph/api/resources/application?view=graph-rest-1.0)
 
 ```HTTP
 /applications?$select=api,appId,appRoles,createdDateTime,displayName,id,identifierUris,isDeviceOnlyAuthSupported,isFallbackPublicClient,keyCredentials,passwordCredentials,publicClient,requiredResourceAccess,samlMetadataUrl,signInAudience,spa,tags,web&$expand=owners($levels=max;$select=id,displayName,userPrincipalName,mail)
