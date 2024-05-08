@@ -1,6 +1,6 @@
 # Report pages
 
-Information about the data model is available [here](Table data model.md).
+Information about the data model is available [here](https://github.com/jesusfer/apps-report/wiki/Data-model).
 
 ## Overview
 
@@ -38,7 +38,7 @@ Filters:
 - If the app needs to be assigned to users or groups so they can use it.
 - By number of assigned principals to the app.
 - If the service principal has an app registration in this tenant.
-- If the service principal has an owner. Review [this information](notifications.md) about what this means.
+- If the service principal has an owner. Review [this information](https://github.com/jesusfer/apps-report/wiki/Notifications) about what this means.
 
 ![enterprise-applications](img/page-enterprise-applications.png)
 
@@ -83,3 +83,9 @@ Detailed information about an app registration. Use the link in the top right to
 Detailed information about a service principal. Use the link in the top right to open its page in the Entra ID portal.
 
 ![enterprise-application-details](img/page-enterprise-application-details.png)
+
+## Data model
+
+This is the data model of the report, which matches the data in [the data model](https://github.com/jesusfer/apps-report/wiki/Data-model).
+
+![report-data-model](img/report-data-model.png)

@@ -1,6 +1,8 @@
-# EXO Permissions
+# Granting EXO Permissions
 
-## Setup
+These instructions don't try to be a replacement from the official docs and are here just for reference. Official docs will probably be always more up-to-date than this document.
+
+## Introduction
 
 The runbook uses a service principal to send email notification when a credential is close to expiration. The email is sent from a service account that must have an inbox in Exchange Online so that it can be used via Microsoft Graph.
 

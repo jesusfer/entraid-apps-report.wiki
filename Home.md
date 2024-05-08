@@ -7,7 +7,7 @@ There’s also some extra information like expiring credentials, permissions gra
 ## Features
 
 * Power BI report with information of App Registrations and Service Principals.
-* Email notifications of expiring credentials to application owners (see [email notifications](notifications.md)).
+* Email notifications of expiring credentials to application owners (see [email notifications](https://github.com/jesusfer/apps-report/wiki/Notifications)).
 * EXO Application Access Policies related to the tenant's service principals.
 
 ### Planned features
@@ -36,11 +36,9 @@ The deployment consists of several steps:
 3. Schedule the runbooks.
 4. Connect and publish the report.
 
-Head over to the [install docs](https://github.com/jesusfer/apps-report/wiki/installation-instructions) to get started.
+Head over to the [install docs](https://github.com/jesusfer/apps-report/wiki/Installation-instructions) to get started.
 
 ## More information
 
-More information available here:
-
-* [Detailed data model](Table data model.md)
-* [Configuration variables](https://github.com/jesusfer/apps-report/wiki/installation-instructions#configuration-variables)
+* [Detailed data model](https://github.com/jesusfer/apps-report/wiki/Data-model)
+* [Configuration variables](https://github.com/jesusfer/apps-report/wiki/Installation-instructions#variables)
