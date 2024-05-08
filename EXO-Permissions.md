@@ -10,7 +10,7 @@ The app registration/service principal needs to be created before granting permi
 
 The steps are:
 
->The first step is part of the [prerequisites](https://github.com/jesusfer/apps-report/wiki/Installation-instructions#prerequisites).
+>The first step is part of the [prerequisites](https://github.com/jesusfer/entraid-apps-report/wiki/Installation-instructions#prerequisites).
 
 1. Have the app registration ready.
     * This service principal is expected to be the same as the one used to connect to MS Graph.

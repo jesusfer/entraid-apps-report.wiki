@@ -1,6 +1,6 @@
 Please review carefully the following instructions. Make sure you read all the notes too, they contain important information.
 
-If something should be clarified, please use the [discussions](https://github.com/jesusfer/apps-report/discussions) section of the repo or create an [issue](https://github.com/jesusfer/apps-report/issues) if you have a problem.
+If something should be clarified, please use the [discussions](https://github.com/jesusfer/entraid-apps-report/discussions) section of the repo or create an [issue](https://github.com/jesusfer/entraid-apps-report/issues) if you have a problem.
 
 ## Prerequisites
 
@@ -37,11 +37,11 @@ In order to install the solution some prerequisites have to be met.
     * The secret is used to authenticate against the MS Graph API.
     * The certificate is used to connect to EXO via CBA app-only authentication. It can be signed by your own CA, a public CA or even self-signed. In any case, you need to have both a `.pfx` (private+public keys) and a `.cer` file (public key). The public key will be uploaded into the app registration, and the private key will be imported into the Automation account.
 
-        >If you need to create a self-signed certificate, you can use the helper script in the [utils folder](https://github.com/jesusfer/apps-report/blob/main/utils/create-cert.ps1).
+        >If you need to create a self-signed certificate, you can use the helper script in the [utils folder](https://github.com/jesusfer/entraid-apps-report/blob/main/utils/create-cert.ps1).
 
     **Exchange Online Permissions**
 
-    To be able to get information about EXO policies and to restrict the Mail.Send application permission, the app registration needs to be assigned either an Application Access Policy or EXO admin roles. Refer to the [EXO Permissions](https://github.com/jesusfer/apps-report/wiki/EXO-Permissions) page to grant these permissions.
+    To be able to get information about EXO policies and to restrict the Mail.Send application permission, the app registration needs to be assigned either an Application Access Policy or EXO admin roles. Refer to the [EXO Permissions](https://github.com/jesusfer/entraid-apps-report/wiki/EXO-Permissions) page to grant these permissions.
 
 ## Azure resources
 
@@ -126,7 +126,7 @@ The following variables need to be created:
 Variable | Type | Example value | Description
 -|-|-|-
 ExpirationDays | Integer | 30 | Number of days in the future to look for expiring credentials
-NotificationEmailBody | String | Body of the notification email | Expected to be HTML. Check [email content](https://github.com/jesusfer/apps-report/wiki/Email-Notifications#email-content) for the format.
+NotificationEmailBody | String | Body of the notification email | Expected to be HTML. Check [email content](https://github.com/jesusfer/entraid-apps-report/wiki/Email-Notifications#email-content) for the format.
 NotificationEmailDefaultAddress | String | An email address | Email address to send notifications to if the app does not have an owner
 NotificationEmailSendAs | String | An email address | Email address of the account used to send email from
 NotificationEmailSubject | String | Expiring credential notification | Subject of the notification email
@@ -153,7 +153,7 @@ The template is available in the `reports` folder. It is a Power BI template wit
 
 After loading the data, the report should now be ready. Publish it and explore it in the Power BI service. Share it with your colleagues too.
 
-Review the [report documentation](https://github.com/jesusfer/apps-report/wiki/Power-BI-Report) for more information of what is available.
+Review the [report documentation](https://github.com/jesusfer/entraid-apps-report/wiki/Power-BI-Report) for more information of what is available.
 
 ## Additional considerations
 
