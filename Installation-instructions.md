@@ -126,7 +126,7 @@ The following variables need to be created:
 Variable | Type | Example value | Description
 -|-|-|-
 ExpirationDays | Integer | 30 | Number of days in the future to look for expiring credentials
-NotificationEmailBody | String | Body of the notification email | Expected to be HTML. Check [email content](https://github.com/jesusfer/apps-report/wiki/Notifications#email-content) for the format.
+NotificationEmailBody | String | Body of the notification email | Expected to be HTML. Check [email content](https://github.com/jesusfer/apps-report/wiki/Email-Notifications#email-content) for the format.
 NotificationEmailDefaultAddress | String | An email address | Email address to send notifications to if the app does not have an owner
 NotificationEmailSendAs | String | An email address | Email address of the account used to send email from
 NotificationEmailSubject | String | Expiring credential notification | Subject of the notification email
