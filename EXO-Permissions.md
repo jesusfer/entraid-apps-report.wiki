@@ -1,4 +1,4 @@
->These instructions don't try to be a replacement from the official docs and are here just for reference. Official docs will probably be always more up-to-date than this document.
+>These instructions don't try to be a replacement of the [official docs](https://learn.microsoft.com/en-us/powershell/exchange/app-only-auth-powershell-v2?view=exchange-ps) and are here just for reference. Official docs will probably be always more up-to-date than this document.
 
 ## Introduction
 
@@ -22,8 +22,6 @@ The steps are:
 
 2. Assign EXO roles to the application using EXO PowerShell so it has permissions to send emails and crawl application access policies.
 
-Docs: [Official docs](https://learn.microsoft.com/en-us/powershell/exchange/app-only-auth-powershell-v2?view=exchange-ps)
-
 There are two options to grant the required permissions in EXO:
 
 1. (Recommended) Assign Roles directly to the service principal with a custom Management Scope
@@ -40,11 +38,7 @@ Connect-ExchangeOnline -Organization $tenant -Verbose -ShowBanner:$false
 
 1. Create a Management Scope to limit the mailboxes the service principal will have access to to send the email notification.
 
-    >This scope will one have one member, the service account.
-
-    Docs:
-    * [New-ManagementScope](https://learn.microsoft.com/en-us/powershell/module/exchange/new-managementscope?view=exchange-ps)
-    * [Recipient filter properties](https://learn.microsoft.com/en-us/powershell/exchange/recipientfilter-properties?view=exchange-ps)
+    >This scope will only have one member, the service account.
 
     ```PowerShell
     $sendMailAs = "apps.notifications@example.onmicrosoft.com"
@@ -52,7 +46,11 @@ Connect-ExchangeOnline -Organization $tenant -Verbose -ShowBanner:$false
     $scope
     ```
 
-2. Register the service principal in EXO.
+    Docs:
+    * [New-ManagementScope](https://learn.microsoft.com/en-us/powershell/module/exchange/new-managementscope?view=exchange-ps)
+    * [Recipient filter properties](https://learn.microsoft.com/en-us/powershell/exchange/recipientfilter-properties?view=exchange-ps)
+
+1. Register the service principal in EXO.
 
     ```PowerShell
     $appId = "a9332347-d082-491e-8e91-1ff05afe770e"
@@ -60,10 +58,7 @@ Connect-ExchangeOnline -Organization $tenant -Verbose -ShowBanner:$false
     New-ServicePrincipal -AppId $appId -DisplayName "SP for Entra ID Apps Report"
     ```
 
-3. Assign roles to the service principal.
-
-    Docs:
-    * [New-ManagementRoleAssignment](https://learn.microsoft.com/en-us/powershell/module/exchange/new-managementroleassignment?view=exchange-ps)
+1. Assign roles to the service principal.
 
     Required permission|Reason
     -|-
@@ -75,7 +70,10 @@ Connect-ExchangeOnline -Organization $tenant -Verbose -ShowBanner:$false
     New-ManagementRoleAssignment -App $appId -Role "View-only Configuration"
     ```
 
-4. Test the new permissions
+    Docs:
+    * [New-ManagementRoleAssignment](https://learn.microsoft.com/en-us/powershell/module/exchange/new-managementroleassignment?view=exchange-ps)
+
+1. Test the new permissions
 
     ```PowerShell
     Test-ServicePrincipalAuthorization -Identity $appId -Resource $sendMailAs

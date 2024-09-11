@@ -1,6 +1,6 @@
 The solution can send email notifications to an application owner when a credential is close to its expiration date.
 
-In many organizations, the person responsible for an application is not the owner in the directory and may not even be able to renew the credential themselves.
+In many organizations, the person responsible for an application is not the owner of application registration in the directory and may not even be able to renew the credential themselves.
 
 For these cases, the solution will look for owners in the notes section of a service principal. The notes section is a free text section where any text can be written. The runbook looks for an email address in the notes, matching the following regular expression: `(owner|propietario)[=:]([\w@.-_]+)`. This regexp is defined in the `directory-sync.ps1` runbook. You can update it if needed to match your own nomenclature.
 
