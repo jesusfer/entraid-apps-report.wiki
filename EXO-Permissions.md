@@ -55,7 +55,7 @@ Connect-ExchangeOnline -Organization $tenant -Verbose -ShowBanner:$false
     ```PowerShell
     $appId = "a9332347-d082-491e-8e91-1ff05afe770e"
     $objectId = "a6850a62-2313-4a38-b9f2-66a1c073163e"
-    New-ServicePrincipal -AppId $appId -DisplayName "SP for Entra ID Apps Report"
+    New-ServicePrincipal -AppId $appId -ObjectId $objectId -DisplayName "SP for Entra ID Apps Report"
     ```
 
 1. Assign roles to the service principal.
